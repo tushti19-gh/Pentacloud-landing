@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 44" width="120" height="44" role="img" aria-label="Xero Partner">
+  <title>Xero</title>
+  <circle cx="22" cy="22" r="15" fill="#13B5EA"/>
+  <path d="M16.5 16.5l11 11M27.5 16.5l-11 11" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round"/>
+  <text x="46" y="28" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="19" font-weight="700" fill="#E2EEFF" letter-spacing="-0.02em">xero</text>
+</svg>

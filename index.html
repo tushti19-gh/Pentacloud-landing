@@ -1,0 +1,1042 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- DRAFT MODE: Remove this meta tag at launch to allow search engine indexing -->
+  <meta name="robots" content="noindex, nofollow">
+  <title>Pentacloud Consulting | Certified Salesforce Consulting for UAE &amp; Qatar</title>
+  <meta name="description" content="Turn scattered leads into a predictable sales pipeline. Certified Salesforce, Zoho, Xero, and Cloud consulting for growing businesses in Dubai, Doha, and Bangalore.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Accessible skip link for keyboard users -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- =========================================================
+       1. MINIMAL NAVBAR
+       Single-purpose header: logo, direct UAE phone, primary CTA.
+       No extra navigation links to prevent attention leakage.
+       ========================================================= -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand-link" aria-label="Pentacloud Consulting home">
+        <img
+          src="images/pentacloud-logo.png"
+          alt="Pentacloud Consulting logo"
+          class="brand-logo"
+          width="210"
+          height="64"
+        >
+      </a>
+
+      <div class="header-actions">
+        <a href="tel:+971545132807" class="header-phone" aria-label="Call Pentacloud Consulting UAE at +971 545 132 807">
+          <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          <span>+971 545 132 807</span>
+        </a>
+        <a href="#hero-consultation" class="btn btn-primary btn-sm js-scroll-to-form">
+          Book a free consultation
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- =========================================================
+         2. HERO SECTION
+         Outcome-driven H1, 1-line subheading, primary & secondary CTAs,
+         short lead form beside it, and partner trust row underneath.
+         ========================================================= -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow eyebrow-light">UAE &amp; Qatar Salesforce Partner</p>
+            <h1 id="hero-heading" class="hero-title">
+              Turn Scattered Leads Into a Predictable Sales Pipeline
+            </h1>
+            <p class="hero-subtitle">
+              Certified Salesforce consulting for 20–200 person businesses in the UAE and Qatar—live in weeks, without spreadsheet chaos.
+            </p>
+
+            <ul class="hero-highlights">
+              <li>
+                <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Capture every WhatsApp, web, and Meta lead automatically</span>
+              </li>
+              <li>
+                <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Clean migration from Excel, Zoho, or legacy CRMs</span>
+              </li>
+              <li>
+                <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Local GCC delivery backed by Dubai, Doha &amp; Bangalore teams</span>
+              </li>
+            </ul>
+
+            <div class="hero-cta-group">
+              <a href="#hero-consultation" class="btn btn-primary btn-lg js-scroll-to-form">
+                Book a free consultation
+              </a>
+              <button type="button" class="btn btn-secondary-light btn-lg js-open-checklist">
+                Get the free CRM readiness checklist
+              </button>
+            </div>
+          </div>
+
+          <!-- Short Lead Form beside Hero Copy -->
+          <div class="form-card" id="hero-consultation">
+            <div class="form-card-header">
+              <h2 class="form-card-title">Book a free consultation</h2>
+              <p class="form-card-subtitle">Get a tailored 30-minute Salesforce roadmap for your team.</p>
+            </div>
+
+            <form class="lead-form" id="hero-lead-form" novalidate>
+              <div class="form-field">
+                <label for="hero-name">Full name <span class="required" aria-hidden="true">*</span></label>
+                <input
+                  type="text"
+                  id="hero-name"
+                  name="name"
+                  autocomplete="name"
+                  placeholder="e.g. Tariq Al Mansoor"
+                  required
+                  aria-describedby="hero-name-error"
+                >
+                <p class="field-error" id="hero-name-error" role="alert"></p>
+              </div>
+
+              <div class="form-field">
+                <label for="hero-email">Work email <span class="required" aria-hidden="true">*</span></label>
+                <input
+                  type="email"
+                  id="hero-email"
+                  name="email"
+                  autocomplete="email"
+                  placeholder="name@company.ae"
+                  required
+                  aria-describedby="hero-email-error"
+                >
+                <p class="field-error" id="hero-email-error" role="alert"></p>
+              </div>
+
+              <div class="form-row-2">
+                <div class="form-field">
+                  <label for="hero-phone">Phone / WhatsApp <span class="required" aria-hidden="true">*</span></label>
+                  <input
+                    type="tel"
+                    id="hero-phone"
+                    name="phone"
+                    autocomplete="tel"
+                    placeholder="+971 50 123 4567"
+                    required
+                    aria-describedby="hero-phone-error"
+                  >
+                  <p class="field-error" id="hero-phone-error" role="alert"></p>
+                </div>
+
+                <div class="form-field">
+                  <label for="hero-size">Company size <span class="required" aria-hidden="true">*</span></label>
+                  <select
+                    id="hero-size"
+                    name="companySize"
+                    required
+                    aria-describedby="hero-size-error"
+                  >
+                    <option value="">Select team size</option>
+                    <option value="1-19">1–19 employees</option>
+                    <option value="20-50">20–50 employees</option>
+                    <option value="51-100">51–100 employees</option>
+                    <option value="101-200">101–200 employees</option>
+                    <option value="200+">200+ employees</option>
+                  </select>
+                  <p class="field-error" id="hero-size-error" role="alert"></p>
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="hero-message">What is your main CRM goal?</label>
+                <textarea
+                  id="hero-message"
+                  name="message"
+                  rows="2"
+                  placeholder="e.g. Replace Excel tracking, integrate Xero &amp; Meta leads..."
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block btn-lg">
+                Book a free consultation
+              </button>
+
+              <p class="form-microcopy">
+                <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                We reply within 24 hours. No spam, no obligation.
+              </p>
+
+              <div class="form-success" role="status" aria-live="polite" hidden>
+                <div class="form-success-icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                </div>
+                <div>
+                  <h3>Consultation request received</h3>
+                  <p>Thank you, <span class="js-submitted-name">there</span>. A senior Salesforce consultant covering UAE &amp; Qatar will reply within 24 hours.</p>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <!-- Partner Trust Row -->
+        <div class="trust-row" aria-label="Certified technology partners">
+          <p class="trust-label">Certified &amp; ecosystem partners</p>
+          <ul class="trust-logos">
+            <li>
+              <img src="images/partner-salesforce.svg" alt="Salesforce partner logo" width="168" height="44" loading="lazy">
+            </li>
+            <li>
+              <img src="images/partner-zoho.svg" alt="Zoho partner logo" width="132" height="44" loading="lazy">
+            </li>
+            <li>
+              <img src="images/partner-xero.svg" alt="Xero partner logo" width="120" height="44" loading="lazy">
+            </li>
+            <li>
+              <img src="images/partner-meta.svg" alt="Meta partner logo" width="124" height="44" loading="lazy">
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3. PROBLEM SECTION
+         3 pain points: scattered leads, manual reporting, no pipeline visibility.
+         ========================================================= -->
+    <section class="section section-light" id="problems" aria-labelledby="problems-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">The hidden cost of outgrowing spreadsheets</p>
+          <h2 id="problems-heading" class="section-title">
+            Why fast-growing teams lose deals before they close
+          </h2>
+          <p class="section-subtitle">
+            When sales run on disconnected sheets and chat threads, growth creates friction instead of revenue.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card problem-card">
+            <div class="card-icon icon-alert" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+            </div>
+            <h3>Scattered leads across tools</h3>
+            <p>
+              Enquiries arrive through Meta ads, web forms, WhatsApp, and personal inboxes. Without one source of truth, hot leads go cold waiting for a follow-up.
+            </p>
+          </article>
+
+          <article class="card problem-card">
+            <div class="card-icon icon-alert" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>
+            </div>
+            <h3>Hours lost to manual reporting</h3>
+            <p>
+              Sales heads and ops managers waste every Sunday evening merging spreadsheets and chasing reps for updates just to build a Monday forecast.
+            </p>
+          </article>
+
+          <article class="card problem-card">
+            <div class="card-icon icon-alert" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94"/><path d="M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19"/><line x1="1" y1="1" x2="23" y2="23"/></svg>
+            </div>
+            <h3>Zero pipeline visibility</h3>
+            <p>
+              You cannot coach reps or predict monthly cash flow when deal stages, quotes, and renewal dates live in people's heads instead of one live dashboard.
+            </p>
+          </article>
+        </div>
+
+        <div class="section-cta-strip">
+          <p>Stop leaking revenue to manual handoffs.</p>
+          <a href="#hero-consultation" class="inline-cta-link js-scroll-to-form">
+            Book a free consultation
+            <span aria-hidden="true">&rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. SOLUTION / SERVICES SECTION
+         4 outcome-focused cards: Implementation, Data migration,
+         Integrations/automation, Training and support.
+         ========================================================= -->
+    <section class="section section-tinted" id="solutions" aria-labelledby="solutions-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Built for adoption and ROI</p>
+          <h2 id="solutions-heading" class="section-title">
+            Everything you need to run a high-velocity Salesforce org
+          </h2>
+          <p class="section-subtitle">
+            We configure Salesforce around your real sales motion—so your team uses it from day one.
+          </p>
+        </div>
+
+        <div class="grid-2">
+          <article class="card service-card">
+            <div class="card-icon icon-brand" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+            </div>
+            <h3>Salesforce Implementation</h3>
+            <p>
+              Go live with Sales Cloud, Service Cloud, or Agentforce tailored to your GCC sales stages, approval rules, and executive KPIs—without bloated features nobody touches.
+            </p>
+            <p class="service-outcome">Outcome: Live pipeline &amp; instant executive forecasting</p>
+          </article>
+
+          <article class="card service-card">
+            <div class="card-icon icon-brand" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+            </div>
+            <h3>Data Migration</h3>
+            <p>
+              Move years of accounts, contacts, and deal history cleanly from Excel, Zoho, or legacy CRMs. We deduplicate, validate, and verify every record before cutover.
+            </p>
+            <p class="service-outcome">Outcome: Clean, trustworthy customer data with zero downtime</p>
+          </article>
+
+          <article class="card service-card">
+            <div class="card-icon icon-brand" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/><line x1="4" y1="4" x2="9" y2="9"/></svg>
+            </div>
+            <h3>Integrations &amp; Automation</h3>
+            <p>
+              Connect Xero accounting, Meta Lead Ads, WhatsApp, and email directly to Salesforce. Trigger instant lead routing, quote approvals, and invoice sync automatically.
+            </p>
+            <p class="service-outcome">Outcome: Faster response times &amp; less manual entry</p>
+          </article>
+
+          <article class="card service-card">
+            <div class="card-icon icon-brand" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3>Training &amp; Support</h3>
+            <p>
+              Hands-on role-based coaching for reps and managers, clear playbooks, and 24/7 certified admin support so your CRM scales smoothly as headcount grows.
+            </p>
+            <p class="service-outcome">Outcome: High rep adoption &amp; reliable ongoing care</p>
+          </article>
+        </div>
+
+        <div class="section-cta-bar">
+          <a href="#hero-consultation" class="btn btn-primary js-scroll-to-form">
+            Book a free consultation
+          </a>
+          <button type="button" class="btn btn-secondary-dark js-open-checklist">
+            Get the free CRM readiness checklist
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5. HOW WE WORK SECTION
+         4-step process (Discover, Design, Build, Support) with timelines.
+         ========================================================= -->
+    <section class="section section-light" id="process" aria-labelledby="process-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Predictable delivery</p>
+          <h2 id="process-heading" class="section-title">
+            From audit to live Salesforce org in 4 structured steps
+          </h2>
+          <p class="section-subtitle">
+            No endless consulting retainers. You get clear milestones, weekly demos, and fixed scope visibility.
+          </p>
+        </div>
+
+        <ol class="process-grid">
+          <li class="process-step">
+            <div class="step-meta">
+              <span class="step-number">01</span>
+              <span class="step-timeline">Week 1</span>
+            </div>
+            <h3>Discover</h3>
+            <p>
+              We audit your sales process, lead channels, and spreadsheet bottlenecks in focused workshops with your sales and IT leads.
+            </p>
+          </li>
+
+          <li class="process-step">
+            <div class="step-meta">
+              <span class="step-number">02</span>
+              <span class="step-timeline">Week 2</span>
+            </div>
+            <h3>Design</h3>
+            <p>
+              We blueprint your pipeline stages, security roles, Xero/Meta integrations, and executive dashboards for sign-off before building.
+            </p>
+          </li>
+
+          <li class="process-step">
+            <div class="step-meta">
+              <span class="step-number">03</span>
+              <span class="step-timeline">Weeks 3–5</span>
+            </div>
+            <h3>Build</h3>
+            <p>
+              Certified engineers configure Salesforce, automate lead routing, migrate cleansed data, and run user testing with your team.
+            </p>
+          </li>
+
+          <li class="process-step">
+            <div class="step-meta">
+              <span class="step-number">04</span>
+              <span class="step-timeline">Week 6 &amp; Ongoing</span>
+            </div>
+            <h3>Support</h3>
+            <p>
+              We train your reps, launch cleanly, and stay by your side with 24/7 support, enhancements, and quarterly CRM reviews.
+            </p>
+          </li>
+        </ol>
+
+        <div class="section-cta-strip">
+          <p>Want to see what your 6-week rollout looks like?</p>
+          <a href="#hero-consultation" class="inline-cta-link js-scroll-to-form">
+            Book a free consultation
+            <span aria-hidden="true">&rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         6. PROOF SECTION
+         Stats bar, Salesforce certifications strip, and
+         testimonial / case study placeholder block.
+         ========================================================= -->
+    <section class="section section-navy" id="proof" aria-labelledby="proof-heading">
+      <div class="container">
+        <div class="section-header section-header-light">
+          <p class="eyebrow eyebrow-light">Verified expertise</p>
+          <h2 id="proof-heading" class="section-title">
+            Certified specialists trusted by growing businesses
+          </h2>
+          <p class="section-subtitle">
+            IT and operations leaders choose Pentacloud for proven credentials, resilient architecture, and always-on support.
+          </p>
+        </div>
+
+        <!-- Stats Bar -->
+        <div class="stats-bar" aria-label="Key performance benchmarks">
+          <div class="stat-item">
+            <span class="stat-value">10+ Years</span>
+            <span class="stat-label">Cloud &amp; CRM Delivery Experience</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">24/7</span>
+            <span class="stat-label">Dedicated Support Coverage</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-value">99.9%</span>
+            <span class="stat-label">Integration &amp; Uptime Availability</span>
+          </div>
+        </div>
+
+        <!-- Certifications Strip -->
+        <div class="certs-wrapper">
+          <h3 class="certs-heading">Official Salesforce Certifications Held by Our Team</h3>
+          <ul class="certs-grid">
+            <li class="cert-badge">
+              <img src="images/cert-salesforce-seal.svg" alt="Salesforce Administrator certification seal" width="40" height="40" loading="lazy">
+              <span>Salesforce Administrator</span>
+            </li>
+            <li class="cert-badge">
+              <img src="images/cert-salesforce-seal.svg" alt="Salesforce Advanced Administrator certification seal" width="40" height="40" loading="lazy">
+              <span>Salesforce Advanced Administrator</span>
+            </li>
+            <li class="cert-badge">
+              <img src="images/cert-salesforce-seal.svg" alt="Salesforce Platform App Builder certification seal" width="40" height="40" loading="lazy">
+              <span>Platform App Builder</span>
+            </li>
+            <li class="cert-badge">
+              <img src="images/cert-salesforce-seal.svg" alt="Salesforce Marketing Cloud certification seal" width="40" height="40" loading="lazy">
+              <span>Marketing Cloud</span>
+            </li>
+            <li class="cert-badge">
+              <img src="images/cert-salesforce-seal.svg" alt="Salesforce Agentforce Specialist certification seal" width="40" height="40" loading="lazy">
+              <span>Agentforce Specialist</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Testimonial / Case Study Placeholder Block
+             Note for editor: Replace placeholder client name/quote with an approved client case study when ready. -->
+        <article class="case-study-card" aria-label="Client case study highlight">
+          <div class="case-study-content">
+            <span class="case-study-tag">Featured Case Study &middot; Dubai &amp; Doha Operations</span>
+            <blockquote>
+              “Before Pentacloud, our regional sales team tracked 400+ monthly enquiries across spreadsheets and WhatsApp. Within five weeks, every Meta and web lead flowed straight into Salesforce and synced with Xero invoicing—cutting response times in half.”
+            </blockquote>
+            <footer class="case-study-author">
+              <strong>Head of Commercial Operations</strong>
+              <span>65-Person B2B Distribution Group, UAE &amp; Qatar <em>(Representative client case study)</em></span>
+            </footer>
+          </div>
+          <div class="case-study-metrics">
+            <div class="metric-box">
+              <span class="metric-number">5 Weeks</span>
+              <span class="metric-desc">Spreadsheet to live Sales Cloud</span>
+            </div>
+            <div class="metric-box">
+              <span class="metric-number">100%</span>
+              <span class="metric-desc">Lead capture across Meta &amp; Web</span>
+            </div>
+            <a href="#hero-consultation" class="btn btn-primary btn-block js-scroll-to-form">
+              Book a free consultation
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         7. INDUSTRIES SECTION
+         6 compact tiles covering target verticals.
+         ========================================================= -->
+    <section class="section section-light" id="industries" aria-labelledby="industries-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Domain experience</p>
+          <h2 id="industries-heading" class="section-title">
+            Tailored CRM workflows for your industry
+          </h2>
+          <p class="section-subtitle">
+            Pre-built sector knowledge means faster discovery and workflows matched to how your customers buy.
+          </p>
+        </div>
+
+        <ul class="industries-grid">
+          <li class="industry-tile">
+            <span class="industry-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+            </span>
+            <div>
+              <h3>Healthcare</h3>
+              <p>Patient enquiry routing, clinic intake tracking &amp; compliant follow-ups.</p>
+            </div>
+          </li>
+
+          <li class="industry-tile">
+            <span class="industry-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+            </span>
+            <div>
+              <h3>Retail &amp; eCommerce</h3>
+              <p>Omnichannel customer profiles, repeat-order journeys &amp; Xero sync.</p>
+            </div>
+          </li>
+
+          <li class="industry-tile">
+            <span class="industry-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            </span>
+            <div>
+              <h3>Real Estate</h3>
+              <p>Broker lead assignment, viewing schedules &amp; unit inventory pipelines.</p>
+            </div>
+          </li>
+
+          <li class="industry-tile">
+            <span class="industry-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+            </span>
+            <div>
+              <h3>Automotive</h3>
+              <p>Test-drive bookings, dealership lead SLAs &amp; after-sales service reminders.</p>
+            </div>
+          </li>
+
+          <li class="industry-tile">
+            <span class="industry-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+            </span>
+            <div>
+              <h3>Marketing &amp; Advertising</h3>
+              <p>Meta ad attribution, retainer pipelines &amp; Marketing Cloud automation.</p>
+            </div>
+          </li>
+
+          <li class="industry-tile">
+            <span class="industry-icon" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+            </span>
+            <div>
+              <h3>Automation</h3>
+              <p>Agentforce AI workflows, quote-to-cash orchestration &amp; ERP triggers.</p>
+            </div>
+          </li>
+        </ul>
+
+        <div class="section-cta-strip">
+          <p>See how we tailor Salesforce for your sector.</p>
+          <a href="#hero-consultation" class="inline-cta-link js-scroll-to-form">
+            Book a free consultation
+            <span aria-hidden="true">&rarr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         8. FAQ ACCORDION
+         5 questions: timeline, cost, data migration,
+         support after go-live, working across India/UAE/Qatar.
+         ========================================================= -->
+    <section class="section section-tinted" id="faq" aria-labelledby="faq-heading">
+      <div class="container container-narrow">
+        <div class="section-header">
+          <p class="eyebrow">Common questions</p>
+          <h2 id="faq-heading" class="section-title">
+            Everything you need to know before getting started
+          </h2>
+        </div>
+
+        <div class="faq-list" id="faq-accordion">
+          <div class="faq-item">
+            <h3 class="faq-question">
+              <button
+                type="button"
+                class="faq-trigger"
+                aria-expanded="true"
+                aria-controls="faq-panel-1"
+                id="faq-btn-1"
+              >
+                <span>How long does a typical Salesforce implementation take?</span>
+                <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+            </h3>
+            <div id="faq-panel-1" class="faq-panel" role="region" aria-labelledby="faq-btn-1">
+              <div class="faq-panel-inner">
+                <p>
+                  For most 20–200 person businesses, a focused Sales Cloud rollout with data migration and core integrations goes live in <strong>4 to 6 weeks</strong>. More complex multi-department or custom ERP integrations typically run 8 to 10 weeks, always broken into weekly reviewable milestones.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3 class="faq-question">
+              <button
+                type="button"
+                class="faq-trigger"
+                aria-expanded="false"
+                aria-controls="faq-panel-2"
+                id="faq-btn-2"
+              >
+                <span>How much does Salesforce consulting and implementation cost?</span>
+                <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+            </h3>
+            <div id="faq-panel-2" class="faq-panel" role="region" aria-labelledby="faq-btn-2" hidden>
+              <div class="faq-panel-inner">
+                <p>
+                  We scope projects on transparent fixed-milestone packages tailored to your user count, data volume, and required integrations (such as Xero or Meta). During your free 30-minute consultation, we give you a clear cost range and license recommendation—so you never overpay for Salesforce tiers you do not need.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3 class="faq-question">
+              <button
+                type="button"
+                class="faq-trigger"
+                aria-expanded="false"
+                aria-controls="faq-panel-3"
+                id="faq-btn-3"
+              >
+                <span>Can you migrate our spreadsheets, Zoho, or legacy CRM data safely?</span>
+                <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+            </h3>
+            <div id="faq-panel-3" class="faq-panel" role="region" aria-labelledby="faq-btn-3" hidden>
+              <div class="faq-panel-inner">
+                <p>
+                  Yes. Because Pentacloud is certified across Salesforce, Zoho, and Xero, we understand how data maps between platforms. We clean duplicates, standardize phone/email formats, test imports in a sandbox first, and verify counts with your team before final go-live.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3 class="faq-question">
+              <button
+                type="button"
+                class="faq-trigger"
+                aria-expanded="false"
+                aria-controls="faq-panel-4"
+                id="faq-btn-4"
+              >
+                <span>What support do we get after Salesforce goes live?</span>
+                <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+            </h3>
+            <div id="faq-panel-4" class="faq-panel" role="region" aria-labelledby="faq-btn-4" hidden>
+              <div class="faq-panel-inner">
+                <p>
+                  Every launch includes hypercare onboarding, recorded training sessions for new hires, and optional 24/7 managed admin support. Whether you need a new dashboard, workflow adjustment, or user permission update, our team responds quickly without needing a full-time internal admin.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3 class="faq-question">
+              <button
+                type="button"
+                class="faq-trigger"
+                aria-expanded="false"
+                aria-controls="faq-panel-5"
+                id="faq-btn-5"
+              >
+                <span>How do you work across offices in Bangalore, Dubai, and Doha?</span>
+                <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+            </h3>
+            <div id="faq-panel-5" class="faq-panel" role="region" aria-labelledby="faq-btn-5" hidden>
+              <div class="faq-panel-inner">
+                <p>
+                  You get GCC-aligned account leadership in Dubai and Doha for discovery, stakeholder alignment, and on-site workshops, paired with our certified Salesforce engineering hub in Bangalore for rapid configuration and 24/7 support—giving you enterprise quality at highly competitive turnaround speeds.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         9. FINAL CTA BANNER (REPEATING THE FORM)
+         Captures high-intent bottom-of-page scrollers.
+         ========================================================= -->
+    <section class="section final-cta" id="final-consultation" aria-labelledby="final-cta-heading">
+      <div class="container">
+        <div class="hero-grid">
+          <div class="final-cta-copy">
+            <p class="eyebrow eyebrow-light">Start with clarity</p>
+            <h2 id="final-cta-heading" class="final-cta-title">
+              Ready to give your sales team a system they actually love using?
+            </h2>
+            <p class="final-cta-subtitle">
+              Book a free 30-minute consultation with a certified Salesforce architect. We will review your current stack and map out quick wins—even if you are still on spreadsheets.
+            </p>
+
+            <ul class="hero-highlights">
+              <li>
+                <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Free review of your current lead flow &amp; tools</span>
+              </li>
+              <li>
+                <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Clear timeline, license advice &amp; milestone estimate</span>
+              </li>
+              <li>
+                <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Direct access to Dubai, Doha &amp; Bangalore specialists</span>
+              </li>
+            </ul>
+
+            <div class="final-cta-secondary">
+              <button type="button" class="btn btn-secondary-light btn-lg js-open-checklist">
+                Get the free CRM readiness checklist
+              </button>
+            </div>
+          </div>
+
+          <!-- Repeated Lead Form -->
+          <div class="form-card">
+            <div class="form-card-header">
+              <h3 class="form-card-title">Book a free consultation</h3>
+              <p class="form-card-subtitle">Tell us a bit about your team—we reply within 24 hours.</p>
+            </div>
+
+            <form class="lead-form" id="footer-lead-form" novalidate>
+              <div class="form-field">
+                <label for="footer-name">Full name <span class="required" aria-hidden="true">*</span></label>
+                <input
+                  type="text"
+                  id="footer-name"
+                  name="name"
+                  autocomplete="name"
+                  placeholder="e.g. Nadia Hassan"
+                  required
+                  aria-describedby="footer-name-error"
+                >
+                <p class="field-error" id="footer-name-error" role="alert"></p>
+              </div>
+
+              <div class="form-field">
+                <label for="footer-email">Work email <span class="required" aria-hidden="true">*</span></label>
+                <input
+                  type="email"
+                  id="footer-email"
+                  name="email"
+                  autocomplete="email"
+                  placeholder="name@company.qa"
+                  required
+                  aria-describedby="footer-email-error"
+                >
+                <p class="field-error" id="footer-email-error" role="alert"></p>
+              </div>
+
+              <div class="form-row-2">
+                <div class="form-field">
+                  <label for="footer-phone">Phone / WhatsApp <span class="required" aria-hidden="true">*</span></label>
+                  <input
+                    type="tel"
+                    id="footer-phone"
+                    name="phone"
+                    autocomplete="tel"
+                    placeholder="+974 5012 3456"
+                    required
+                    aria-describedby="footer-phone-error"
+                  >
+                  <p class="field-error" id="footer-phone-error" role="alert"></p>
+                </div>
+
+                <div class="form-field">
+                  <label for="footer-size">Company size <span class="required" aria-hidden="true">*</span></label>
+                  <select
+                    id="footer-size"
+                    name="companySize"
+                    required
+                    aria-describedby="footer-size-error"
+                  >
+                    <option value="">Select team size</option>
+                    <option value="1-19">1–19 employees</option>
+                    <option value="20-50">20–50 employees</option>
+                    <option value="51-100">51–100 employees</option>
+                    <option value="101-200">101–200 employees</option>
+                    <option value="200+">200+ employees</option>
+                  </select>
+                  <p class="field-error" id="footer-size-error" role="alert"></p>
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="footer-message">What is your main CRM goal?</label>
+                <textarea
+                  id="footer-message"
+                  name="message"
+                  rows="2"
+                  placeholder="e.g. Improve pipeline reporting across UAE &amp; Qatar..."
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block btn-lg">
+                Book a free consultation
+              </button>
+
+              <p class="form-microcopy">
+                <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                We reply within 24 hours. Confidential &amp; zero obligation.
+              </p>
+
+              <div class="form-success" role="status" aria-live="polite" hidden>
+                <div class="form-success-icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                </div>
+                <div>
+                  <h3>Consultation request received</h3>
+                  <p>Thank you, <span class="js-submitted-name">there</span>. A senior Salesforce consultant covering UAE &amp; Qatar will reply within 24 hours.</p>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+       Offices (Dubai, Doha, Bangalore), contact phone, social links,
+       Privacy Policy & Terms modals (keeps single-page focus).
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo-badge">
+            <img
+              src="images/pentacloud-logo.png"
+              alt="Pentacloud Consulting logo"
+              width="190"
+              height="58"
+              loading="lazy"
+            >
+          </div>
+          <p class="footer-tagline">
+            Certified Salesforce, Zoho, Xero &amp; Cloud solutions partner helping growing businesses turn scattered operations into predictable revenue.
+          </p>
+          <a href="tel:+971545132807" class="footer-phone">
+            +971 545 132 807
+          </a>
+        </div>
+
+        <div class="footer-locations">
+          <h3 class="footer-heading">Our Offices</h3>
+          <ul class="location-list">
+            <li>
+              <strong>Dubai, UAE</strong>
+              <span>Regional Commercial &amp; Consulting Hub</span>
+            </li>
+            <li>
+              <strong>Doha, Qatar</strong>
+              <span>Qatar Client Advisory &amp; Delivery</span>
+            </li>
+            <li>
+              <strong>Bangalore, India</strong>
+              <span>Certified Engineering &amp; 24/7 Support Center</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer-social">
+          <h3 class="footer-heading">Connect With Us</h3>
+          <div class="social-links">
+            <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="Pentacloud Consulting on LinkedIn" class="social-link">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+            </a>
+            <a href="https://x.com" target="_blank" rel="noopener noreferrer" aria-label="Pentacloud Consulting on X" class="social-link">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+            <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer" aria-label="Pentacloud Consulting on YouTube" class="social-link">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+            </a>
+          </div>
+          <p class="footer-note">
+            <button type="button" class="footer-text-btn js-open-checklist">
+              Get the free CRM readiness checklist
+            </button>
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="current-year">2026</span> Pentacloud Consulting. All rights reserved.</p>
+        <div class="footer-legal">
+          <button type="button" class="legal-link" data-legal-modal="privacy-modal">Privacy Policy</button>
+          <button type="button" class="legal-link" data-legal-modal="terms-modal">Terms of Service</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       STICKY MOBILE CTA BAR
+       Ensures primary CTA and direct call stay 1 tap away on mobile.
+       ========================================================= -->
+  <div class="mobile-sticky-cta" id="mobile-sticky-cta" role="region" aria-label="Quick actions">
+    <a href="tel:+971545132807" class="btn btn-secondary-dark mobile-call-btn">
+      Call UAE
+    </a>
+    <a href="#hero-consultation" class="btn btn-primary mobile-book-btn js-scroll-to-form">
+      Book a free consultation
+    </a>
+  </div>
+
+  <!-- =========================================================
+       SECONDARY CTA MODAL: FREE CRM READINESS CHECKLIST
+       ========================================================= -->
+  <dialog class="modal" id="checklist-modal" aria-labelledby="checklist-modal-title">
+    <div class="modal-inner">
+      <div class="modal-header">
+        <div>
+          <p class="eyebrow">Free GCC Growth Resource</p>
+          <h2 id="checklist-modal-title" class="modal-title">CRM Readiness Checklist (UAE &amp; Qatar)</h2>
+        </div>
+        <button type="button" class="modal-close" data-close-modal aria-label="Close checklist modal">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+
+      <p class="modal-desc">
+        Ensure your sales data, integrations, and team workflows are ready before migrating from spreadsheets or Zoho to Salesforce.
+      </p>
+
+      <form class="checklist-form" id="checklist-form" novalidate>
+        <div class="form-row-2">
+          <div class="form-field">
+            <label for="checklist-name">Full name <span class="required" aria-hidden="true">*</span></label>
+            <input type="text" id="checklist-name" name="name" placeholder="Your name" required aria-describedby="checklist-name-error">
+            <p class="field-error" id="checklist-name-error" role="alert"></p>
+          </div>
+          <div class="form-field">
+            <label for="checklist-email">Work email <span class="required" aria-hidden="true">*</span></label>
+            <input type="email" id="checklist-email" name="email" placeholder="name@company.ae" required aria-describedby="checklist-email-error">
+            <p class="field-error" id="checklist-email-error" role="alert"></p>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block">
+          Download the free checklist
+        </button>
+        <p class="form-microcopy">Instant browser download &mdash; zero spam.</p>
+
+        <div class="form-success" id="checklist-success" role="status" aria-live="polite" hidden>
+          <div class="form-success-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+          </div>
+          <div>
+            <h3>Your checklist is ready</h3>
+            <p>Your download started automatically. Want help scoring your readiness? <a href="#hero-consultation" class="inline-cta-link js-scroll-to-form" data-close-modal>Book a free consultation &rarr;</a></p>
+          </div>
+        </div>
+      </form>
+    </div>
+  </dialog>
+
+  <!-- Privacy Policy Modal -->
+  <dialog class="modal" id="privacy-modal" aria-labelledby="privacy-modal-title">
+    <div class="modal-inner">
+      <div class="modal-header">
+        <h2 id="privacy-modal-title" class="modal-title">Privacy Policy</h2>
+        <button type="button" class="modal-close" data-close-modal aria-label="Close privacy policy">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="legal-body">
+        <p>Pentacloud Consulting collects the contact information you submit through our consultation and checklist forms solely to respond to your inquiry, prepare your CRM assessment, and deliver requested resources.</p>
+        <p>We never sell or rent your data to third parties. You may request access, correction, or deletion of your contact details at any time by contacting our team at +971 545 132 807.</p>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Terms Modal -->
+  <dialog class="modal" id="terms-modal" aria-labelledby="terms-modal-title">
+    <div class="modal-inner">
+      <div class="modal-header">
+        <h2 id="terms-modal-title" class="modal-title">Terms of Service</h2>
+        <button type="button" class="modal-close" data-close-modal aria-label="Close terms of service">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="legal-body">
+        <p>Consultations booked through this page are complimentary discovery sessions intended to assess your CRM and cloud requirements. Formal implementation, data migration, and support engagements are governed by a separate Statement of Work agreed between Pentacloud Consulting and your organization.</p>
+        <p>Salesforce, Zoho, Xero, and Meta trademarks belong to their respective owners.</p>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
