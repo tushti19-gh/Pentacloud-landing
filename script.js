@@ -1,7 +1,8 @@
 /**
  * Pentacloud Consulting Landing Page Interactions
- * Plain vanilla JS: accessible accordion, shared form validation,
- * native dialog modals, checklist download, and smart mobile sticky CTA.
+ * Vanilla JS: navbar scroll state, IntersectionObserver scroll reveals,
+ * process connector line draw, stats count-up, smooth FAQ accordion,
+ * shared form validation + loading/tick states, modals, and mobile sticky CTA.
  */
 
 (function () {
@@ -10,7 +11,22 @@
   const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   /* --------------------------------------------------------------------------
-     1. Smooth Scroll to Consultation Form
+     1. Navbar Scroll State (Blur + Shadow after scrolling)
+     -------------------------------------------------------------------------- */
+  function initScrolledNavbar() {
+    const header = document.querySelector('.site-header');
+    if (!header) return;
+
+    function updateHeaderState() {
+      header.classList.toggle('is-scrolled', window.scrollY > 24);
+    }
+
+    updateHeaderState();
+    window.addEventListener('scroll', updateHeaderState, { passive: true });
+  }
+
+  /* --------------------------------------------------------------------------
+     2. Smooth Scroll to Consultation Form
      -------------------------------------------------------------------------- */
   function initFormScrollLinks() {
     const links = document.querySelectorAll('.js-scroll-to-form');
@@ -27,7 +43,6 @@
           block: 'center',
         });
 
-        // Delay focus slightly so smooth scroll isn't interrupted
         window.setTimeout(() => {
           if (heroNameInput) {
             heroNameInput.focus({ preventScroll: true });
@@ -38,7 +53,102 @@
   }
 
   /* --------------------------------------------------------------------------
-     2. Accessible FAQ Accordion (Mouse + Keyboard Arrow/Home/End Navigation)
+     3. Scroll Reveal & Process Connecting Line (IntersectionObserver)
+     -------------------------------------------------------------------------- */
+  function initScrollReveal() {
+    const revealEls = document.querySelectorAll('[data-reveal]');
+    const processTrack = document.getElementById('process-track');
+
+    if (prefersReducedMotion || !('IntersectionObserver' in window)) {
+      revealEls.forEach((el) => el.classList.add('is-revealed'));
+      if (processTrack) processTrack.classList.add('is-drawn');
+      return;
+    }
+
+    const revealObserver = new IntersectionObserver(
+      (entries, observer) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-revealed');
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.12, rootMargin: '0px 0px -40px 0px' }
+    );
+
+    revealEls.forEach((el) => revealObserver.observe(el));
+
+    if (processTrack) {
+      const lineObserver = new IntersectionObserver(
+        (entries, observer) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              processTrack.classList.add('is-drawn');
+              observer.unobserve(entry.target);
+            }
+          });
+        },
+        { threshold: 0.25 }
+      );
+      lineObserver.observe(processTrack);
+    }
+  }
+
+  /* --------------------------------------------------------------------------
+     4. Stats Numbers Count-Up (10+, 24/7, 99.9%)
+     -------------------------------------------------------------------------- */
+  function initStatsCounter() {
+    const counters = Array.from(document.querySelectorAll('.js-count-up'));
+    if (counters.length === 0 || prefersReducedMotion || !('IntersectionObserver' in window)) {
+      return;
+    }
+
+    function animateCounter(el) {
+      const target = parseFloat(el.dataset.countTarget || '0');
+      const decimals = parseInt(el.dataset.countDecimals || '0', 10);
+      const suffix = el.dataset.countSuffix || '';
+      const duration = 750;
+      const startTime = performance.now();
+
+      function tick(now) {
+        const elapsed = Math.min((now - startTime) / duration, 1);
+        // Cubic ease-out
+        const eased = 1 - Math.pow(1 - elapsed, 3);
+        const current = target * eased;
+        const formatted = decimals > 0 ? current.toFixed(decimals) : String(Math.round(current));
+        el.textContent = formatted + suffix;
+
+        if (elapsed < 1) {
+          requestAnimationFrame(tick);
+        } else {
+          el.textContent = (decimals > 0 ? target.toFixed(decimals) : String(target)) + suffix;
+        }
+      }
+
+      requestAnimationFrame(tick);
+    }
+
+    const statsBar = document.querySelector('.stats-bar');
+    if (!statsBar) return;
+
+    const statsObserver = new IntersectionObserver(
+      (entries, observer) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            counters.forEach((counter) => animateCounter(counter));
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.3 }
+    );
+
+    statsObserver.observe(statsBar);
+  }
+
+  /* --------------------------------------------------------------------------
+     5. Accessible Smooth FAQ Accordion (CSS Grid Height + Keyboard Navigation)
      -------------------------------------------------------------------------- */
   function initFaqAccordion() {
     const accordion = document.getElementById('faq-accordion');
@@ -51,14 +161,18 @@
       const panel = panelId ? document.getElementById(panelId) : null;
       trigger.setAttribute('aria-expanded', String(expand));
       if (panel) {
-        panel.hidden = !expand;
+        panel.setAttribute('data-open', String(expand));
+        if (expand) {
+          panel.removeAttribute('inert');
+        } else {
+          panel.setAttribute('inert', '');
+        }
       }
     }
 
     triggers.forEach((trigger, index) => {
       trigger.addEventListener('click', () => {
         const isExpanded = trigger.getAttribute('aria-expanded') === 'true';
-        // Close sibling items to keep scanning clean and focused
         triggers.forEach((other) => setExpanded(other, false));
         setExpanded(trigger, !isExpanded);
       });
@@ -79,7 +193,7 @@
   }
 
   /* --------------------------------------------------------------------------
-     3. Shared Inline Form Validation & Submission Handler
+     6. Shared Inline Form Validation & Loading/Tick Submission Handler
      -------------------------------------------------------------------------- */
   const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
@@ -145,7 +259,19 @@
         return;
       }
 
-      onValidSubmit(formElement);
+      const submitBtn = formElement.querySelector('.js-submit-btn');
+      const labelEl = submitBtn ? submitBtn.querySelector('.btn-label') : null;
+
+      if (submitBtn && !prefersReducedMotion) {
+        submitBtn.classList.add('is-loading');
+        if (labelEl) labelEl.textContent = 'Sending...';
+        window.setTimeout(() => {
+          submitBtn.classList.remove('is-loading');
+          onValidSubmit(formElement);
+        }, 420);
+      } else {
+        onValidSubmit(formElement);
+      }
     });
   }
 
@@ -153,7 +279,8 @@
     const nameField = formElement.querySelector('input[name="name"]');
     const successBanner = formElement.querySelector('.form-success');
     const nameTarget = formElement.querySelector('.js-submitted-name');
-    const submitBtn = formElement.querySelector('button[type="submit"]');
+    const submitBtn = formElement.querySelector('.js-submit-btn');
+    const labelEl = submitBtn ? submitBtn.querySelector('.btn-label') : null;
 
     if (nameTarget && nameField) {
       const firstName = nameField.value.trim().split(/\s+/)[0];
@@ -165,8 +292,9 @@
     }
 
     if (submitBtn) {
+      submitBtn.classList.add('is-success');
       submitBtn.disabled = true;
-      submitBtn.textContent = 'Request sent';
+      if (labelEl) labelEl.textContent = 'Request received';
     }
   }
 
@@ -214,7 +342,7 @@
   }
 
   /* --------------------------------------------------------------------------
-     4. Native <dialog> Modals (Checklist, Privacy Policy, Terms)
+     7. Native <dialog> Modals (Checklist, Privacy Policy, Terms)
      -------------------------------------------------------------------------- */
   function initModals() {
     const checklistModal = document.getElementById('checklist-modal');
@@ -238,12 +366,10 @@
     });
 
     document.querySelectorAll('.modal').forEach((modal) => {
-      // Close on explicit close buttons (including inside modal links)
       modal.querySelectorAll('[data-close-modal]').forEach((closeBtn) => {
         closeBtn.addEventListener('click', () => modal.close());
       });
 
-      // Close when clicking the backdrop outside .modal-inner
       modal.addEventListener('click', (event) => {
         if (event.target === modal) {
           modal.close();
@@ -253,9 +379,7 @@
   }
 
   /* --------------------------------------------------------------------------
-     5. Smart Sticky Mobile CTA Visibility
-     Hides the bottom bar when either consultation form is visible on screen
-     so it never covers inputs or submit buttons.
+     8. Smart Sticky Mobile CTA Visibility
      -------------------------------------------------------------------------- */
   function initStickyMobileCta() {
     const stickyBar = document.getElementById('mobile-sticky-cta');
@@ -294,7 +418,10 @@
       yearEl.textContent = String(new Date().getFullYear());
     }
 
+    initScrolledNavbar();
     initFormScrollLinks();
+    initScrollReveal();
+    initStatsCounter();
     initFaqAccordion();
     initModals();
     initStickyMobileCta();
@@ -312,9 +439,11 @@
       (form) => {
         downloadReadinessChecklist();
         const successEl = document.getElementById('checklist-success');
-        const submitBtn = form.querySelector('button[type="submit"]');
+        const submitBtn = form.querySelector('.js-submit-btn');
+        const labelEl = submitBtn ? submitBtn.querySelector('.btn-label') : null;
         if (successEl) successEl.hidden = false;
-        if (submitBtn) submitBtn.textContent = 'Download again';
+        if (submitBtn) submitBtn.classList.add('is-success');
+        if (labelEl) labelEl.textContent = 'Download again';
       }
     );
   });

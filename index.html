@@ -9,8 +9,9 @@
   <meta name="description" content="Turn scattered leads into a predictable sales pipeline. Certified Salesforce, Zoho, Xero, and Cloud consulting for growing businesses in Dubai, Doha, and Bangalore.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Nunito:wght@700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add('js-anim');</script>
 </head>
 <body>
   <!-- Accessible skip link for keyboard users -->
@@ -54,18 +55,20 @@
          short lead form beside it, and partner trust row underneath.
          ========================================================= -->
     <section class="hero" aria-labelledby="hero-heading">
-      <div class="container">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-container">
         <div class="hero-grid">
           <div class="hero-copy">
-            <p class="eyebrow eyebrow-light">UAE &amp; Qatar Salesforce Partner</p>
-            <h1 id="hero-heading" class="hero-title">
-              Turn Scattered Leads Into a Predictable Sales Pipeline
+            <p class="eyebrow eyebrow-pill hero-anim" style="--stagger: 0;">UAE &amp; Qatar Salesforce Partner</p>
+            <h1 id="hero-heading" class="hero-title hero-anim" style="--stagger: 1;">
+              Turn Scattered Leads Into a <span class="text-accent">Predictable Sales Pipeline</span>
             </h1>
-            <p class="hero-subtitle">
+            <div class="hero-divider hero-anim" style="--stagger: 1;" aria-hidden="true"></div>
+            <p class="hero-subtitle hero-anim" style="--stagger: 2;">
               Certified Salesforce consulting for 20–200 person businesses in the UAE and Qatar—live in weeks, without spreadsheet chaos.
             </p>
 
-            <ul class="hero-highlights">
+            <ul class="hero-highlights hero-anim" style="--stagger: 3;">
               <li>
                 <svg class="icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
                 <span>Capture every WhatsApp, web, and Meta lead automatically</span>
@@ -80,21 +83,23 @@
               </li>
             </ul>
 
-            <div class="hero-cta-group">
+            <div class="hero-cta-group hero-anim" style="--stagger: 4;">
               <a href="#hero-consultation" class="btn btn-primary btn-lg js-scroll-to-form">
-                Book a free consultation
+                <span>Book a free consultation</span>
+                <svg class="btn-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
               </a>
               <button type="button" class="btn btn-secondary-light btn-lg js-open-checklist">
-                Get the free CRM readiness checklist
+                <span>Get the free CRM readiness checklist</span>
               </button>
             </div>
           </div>
 
           <!-- Short Lead Form beside Hero Copy -->
-          <div class="form-card" id="hero-consultation">
+          <div class="form-card hero-form-card hero-anim" id="hero-consultation" style="--stagger: 2;">
             <div class="form-card-header">
-              <h2 class="form-card-title">Book a free consultation</h2>
-              <p class="form-card-subtitle">Get a tailored 30-minute Salesforce roadmap for your team.</p>
+              <span class="form-badge">Free 30-Min Audit</span>
+              <h2 class="form-card-title">Schedule a free consultation</h2>
+              <p class="form-card-subtitle">We reply within 24 hours with a clear Salesforce roadmap.</p>
             </div>
 
             <form class="lead-form" id="hero-lead-form" novalidate>
@@ -170,8 +175,12 @@
                 ></textarea>
               </div>
 
-              <button type="submit" class="btn btn-primary btn-block btn-lg">
-                Book a free consultation
+              <button type="submit" class="btn btn-primary btn-block btn-lg js-submit-btn">
+                <span class="btn-spinner" aria-hidden="true"></span>
+                <span class="btn-tick" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                </span>
+                <span class="btn-label">Book a free consultation</span>
               </button>
 
               <p class="form-microcopy">
@@ -192,23 +201,41 @@
           </div>
         </div>
 
-        <!-- Partner Trust Row -->
-        <div class="trust-row" aria-label="Certified technology partners">
+        <!-- Partner Trust Row (Infinite Marquee, pauses on hover) -->
+        <div class="trust-row hero-anim" style="--stagger: 4;" aria-label="Certified technology partners">
           <p class="trust-label">Certified &amp; ecosystem partners</p>
-          <ul class="trust-logos">
-            <li>
-              <img src="images/partner-salesforce.svg" alt="Salesforce partner logo" width="168" height="44" loading="lazy">
-            </li>
-            <li>
-              <img src="images/partner-zoho.svg" alt="Zoho partner logo" width="132" height="44" loading="lazy">
-            </li>
-            <li>
-              <img src="images/partner-xero.svg" alt="Xero partner logo" width="120" height="44" loading="lazy">
-            </li>
-            <li>
-              <img src="images/partner-meta.svg" alt="Meta partner logo" width="124" height="44" loading="lazy">
-            </li>
-          </ul>
+          <div class="trust-marquee">
+            <div class="trust-marquee-track">
+              <ul class="trust-logos">
+                <li>
+                  <img src="images/partner-salesforce.svg" alt="Salesforce partner logo" width="168" height="44" loading="lazy">
+                </li>
+                <li>
+                  <img src="images/partner-zoho.svg" alt="Zoho partner logo" width="132" height="44" loading="lazy">
+                </li>
+                <li>
+                  <img src="images/partner-xero.svg" alt="Xero partner logo" width="120" height="44" loading="lazy">
+                </li>
+                <li>
+                  <img src="images/partner-meta.svg" alt="Meta partner logo" width="124" height="44" loading="lazy">
+                </li>
+              </ul>
+              <ul class="trust-logos trust-logos-dup" aria-hidden="true">
+                <li>
+                  <img src="images/partner-salesforce.svg" alt="" width="168" height="44" loading="lazy">
+                </li>
+                <li>
+                  <img src="images/partner-zoho.svg" alt="" width="132" height="44" loading="lazy">
+                </li>
+                <li>
+                  <img src="images/partner-xero.svg" alt="" width="120" height="44" loading="lazy">
+                </li>
+                <li>
+                  <img src="images/partner-meta.svg" alt="" width="124" height="44" loading="lazy">
+                </li>
+              </ul>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -219,7 +246,7 @@
          ========================================================= -->
     <section class="section section-light" id="problems" aria-labelledby="problems-heading">
       <div class="container">
-        <div class="section-header">
+        <div class="section-header" data-reveal>
           <p class="eyebrow">The hidden cost of outgrowing spreadsheets</p>
           <h2 id="problems-heading" class="section-title">
             Why fast-growing teams lose deals before they close
@@ -230,7 +257,7 @@
         </div>
 
         <div class="grid-3">
-          <article class="card problem-card">
+          <article class="card problem-card" data-reveal style="--reveal-delay: 0ms;">
             <div class="card-icon icon-alert" aria-hidden="true">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
             </div>
@@ -240,7 +267,7 @@
             </p>
           </article>
 
-          <article class="card problem-card">
+          <article class="card problem-card" data-reveal style="--reveal-delay: 90ms;">
             <div class="card-icon icon-alert" aria-hidden="true">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>
             </div>
@@ -250,7 +277,7 @@
             </p>
           </article>
 
-          <article class="card problem-card">
+          <article class="card problem-card" data-reveal style="--reveal-delay: 180ms;">
             <div class="card-icon icon-alert" aria-hidden="true">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94"/><path d="M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19"/><line x1="1" y1="1" x2="23" y2="23"/></svg>
             </div>
@@ -278,7 +305,7 @@
          ========================================================= -->
     <section class="section section-tinted" id="solutions" aria-labelledby="solutions-heading">
       <div class="container">
-        <div class="section-header">
+        <div class="section-header" data-reveal>
           <p class="eyebrow">Built for adoption and ROI</p>
           <h2 id="solutions-heading" class="section-title">
             Everything you need to run a high-velocity Salesforce org
@@ -289,7 +316,7 @@
         </div>
 
         <div class="grid-2">
-          <article class="card service-card">
+          <article class="card service-card" data-reveal style="--reveal-delay: 0ms;">
             <div class="card-icon icon-brand" aria-hidden="true">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
             </div>
@@ -300,7 +327,7 @@
             <p class="service-outcome">Outcome: Live pipeline &amp; instant executive forecasting</p>
           </article>
 
-          <article class="card service-card">
+          <article class="card service-card" data-reveal style="--reveal-delay: 80ms;">
             <div class="card-icon icon-brand" aria-hidden="true">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
             </div>
@@ -311,7 +338,7 @@
             <p class="service-outcome">Outcome: Clean, trustworthy customer data with zero downtime</p>
           </article>
 
-          <article class="card service-card">
+          <article class="card service-card" data-reveal style="--reveal-delay: 160ms;">
             <div class="card-icon icon-brand" aria-hidden="true">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/><line x1="4" y1="4" x2="9" y2="9"/></svg>
             </div>
@@ -322,7 +349,7 @@
             <p class="service-outcome">Outcome: Faster response times &amp; less manual entry</p>
           </article>
 
-          <article class="card service-card">
+          <article class="card service-card" data-reveal style="--reveal-delay: 240ms;">
             <div class="card-icon icon-brand" aria-hidden="true">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
             </div>
@@ -351,7 +378,7 @@
          ========================================================= -->
     <section class="section section-light" id="process" aria-labelledby="process-heading">
       <div class="container">
-        <div class="section-header">
+        <div class="section-header" data-reveal>
           <p class="eyebrow">Predictable delivery</p>
           <h2 id="process-heading" class="section-title">
             From audit to live Salesforce org in 4 structured steps
@@ -361,51 +388,56 @@
           </p>
         </div>
 
-        <ol class="process-grid">
-          <li class="process-step">
-            <div class="step-meta">
-              <span class="step-number">01</span>
-              <span class="step-timeline">Week 1</span>
-            </div>
-            <h3>Discover</h3>
-            <p>
-              We audit your sales process, lead channels, and spreadsheet bottlenecks in focused workshops with your sales and IT leads.
-            </p>
-          </li>
+        <div class="process-track" id="process-track">
+          <div class="process-connector" aria-hidden="true">
+            <span class="process-connector-fill"></span>
+          </div>
+          <ol class="process-grid">
+            <li class="process-step" data-reveal style="--reveal-delay: 0ms;">
+              <div class="step-meta">
+                <span class="step-number">01</span>
+                <span class="step-timeline">Week 1</span>
+              </div>
+              <h3>Discover</h3>
+              <p>
+                We audit your sales process, lead channels, and spreadsheet bottlenecks in focused workshops with your sales and IT leads.
+              </p>
+            </li>
 
-          <li class="process-step">
-            <div class="step-meta">
-              <span class="step-number">02</span>
-              <span class="step-timeline">Week 2</span>
-            </div>
-            <h3>Design</h3>
-            <p>
-              We blueprint your pipeline stages, security roles, Xero/Meta integrations, and executive dashboards for sign-off before building.
-            </p>
-          </li>
+            <li class="process-step" data-reveal style="--reveal-delay: 80ms;">
+              <div class="step-meta">
+                <span class="step-number">02</span>
+                <span class="step-timeline">Week 2</span>
+              </div>
+              <h3>Design</h3>
+              <p>
+                We blueprint your pipeline stages, security roles, Xero/Meta integrations, and executive dashboards for sign-off before building.
+              </p>
+            </li>
 
-          <li class="process-step">
-            <div class="step-meta">
-              <span class="step-number">03</span>
-              <span class="step-timeline">Weeks 3–5</span>
-            </div>
-            <h3>Build</h3>
-            <p>
-              Certified engineers configure Salesforce, automate lead routing, migrate cleansed data, and run user testing with your team.
-            </p>
-          </li>
+            <li class="process-step" data-reveal style="--reveal-delay: 160ms;">
+              <div class="step-meta">
+                <span class="step-number">03</span>
+                <span class="step-timeline">Weeks 3–5</span>
+              </div>
+              <h3>Build</h3>
+              <p>
+                Certified engineers configure Salesforce, automate lead routing, migrate cleansed data, and run user testing with your team.
+              </p>
+            </li>
 
-          <li class="process-step">
-            <div class="step-meta">
-              <span class="step-number">04</span>
-              <span class="step-timeline">Week 6 &amp; Ongoing</span>
-            </div>
-            <h3>Support</h3>
-            <p>
-              We train your reps, launch cleanly, and stay by your side with 24/7 support, enhancements, and quarterly CRM reviews.
-            </p>
-          </li>
-        </ol>
+            <li class="process-step" data-reveal style="--reveal-delay: 240ms;">
+              <div class="step-meta">
+                <span class="step-number">04</span>
+                <span class="step-timeline">Week 6 &amp; Ongoing</span>
+              </div>
+              <h3>Support</h3>
+              <p>
+                We train your reps, launch cleanly, and stay by your side with 24/7 support, enhancements, and quarterly CRM reviews.
+              </p>
+            </li>
+          </ol>
+        </div>
 
         <div class="section-cta-strip">
           <p>Want to see what your 6-week rollout looks like?</p>
@@ -424,7 +456,7 @@
          ========================================================= -->
     <section class="section section-navy" id="proof" aria-labelledby="proof-heading">
       <div class="container">
-        <div class="section-header section-header-light">
+        <div class="section-header section-header-light" data-reveal>
           <p class="eyebrow eyebrow-light">Verified expertise</p>
           <h2 id="proof-heading" class="section-title">
             Certified specialists trusted by growing businesses
@@ -436,22 +468,22 @@
 
         <!-- Stats Bar -->
         <div class="stats-bar" aria-label="Key performance benchmarks">
-          <div class="stat-item">
-            <span class="stat-value">10+ Years</span>
+          <div class="stat-item" data-reveal style="--reveal-delay: 0ms;">
+            <span class="stat-value js-count-up" data-count-target="10" data-count-suffix="+ Years">10+ Years</span>
             <span class="stat-label">Cloud &amp; CRM Delivery Experience</span>
           </div>
-          <div class="stat-item">
-            <span class="stat-value">24/7</span>
+          <div class="stat-item" data-reveal style="--reveal-delay: 90ms;">
+            <span class="stat-value js-count-up" data-count-target="24" data-count-suffix="/7">24/7</span>
             <span class="stat-label">Dedicated Support Coverage</span>
           </div>
-          <div class="stat-item">
-            <span class="stat-value">99.9%</span>
+          <div class="stat-item" data-reveal style="--reveal-delay: 180ms;">
+            <span class="stat-value js-count-up" data-count-target="99.9" data-count-decimals="1" data-count-suffix="%">99.9%</span>
             <span class="stat-label">Integration &amp; Uptime Availability</span>
           </div>
         </div>
 
         <!-- Certifications Strip -->
-        <div class="certs-wrapper">
+        <div class="certs-wrapper" data-reveal>
           <h3 class="certs-heading">Official Salesforce Certifications Held by Our Team</h3>
           <ul class="certs-grid">
             <li class="cert-badge">
@@ -479,7 +511,7 @@
 
         <!-- Testimonial / Case Study Placeholder Block
              Note for editor: Replace placeholder client name/quote with an approved client case study when ready. -->
-        <article class="case-study-card" aria-label="Client case study highlight">
+        <article class="case-study-card" data-reveal aria-label="Client case study highlight">
           <div class="case-study-content">
             <span class="case-study-tag">Featured Case Study &middot; Dubai &amp; Doha Operations</span>
             <blockquote>
@@ -513,7 +545,7 @@
          ========================================================= -->
     <section class="section section-light" id="industries" aria-labelledby="industries-heading">
       <div class="container">
-        <div class="section-header">
+        <div class="section-header" data-reveal>
           <p class="eyebrow">Domain experience</p>
           <h2 id="industries-heading" class="section-title">
             Tailored CRM workflows for your industry
@@ -524,7 +556,7 @@
         </div>
 
         <ul class="industries-grid">
-          <li class="industry-tile">
+          <li class="industry-tile" data-reveal style="--reveal-delay: 0ms;">
             <span class="industry-icon" aria-hidden="true">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
             </span>
@@ -534,7 +566,7 @@
             </div>
           </li>
 
-          <li class="industry-tile">
+          <li class="industry-tile" data-reveal style="--reveal-delay: 60ms;">
             <span class="industry-icon" aria-hidden="true">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
             </span>
@@ -544,7 +576,7 @@
             </div>
           </li>
 
-          <li class="industry-tile">
+          <li class="industry-tile" data-reveal style="--reveal-delay: 120ms;">
             <span class="industry-icon" aria-hidden="true">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
             </span>
@@ -554,7 +586,7 @@
             </div>
           </li>
 
-          <li class="industry-tile">
+          <li class="industry-tile" data-reveal style="--reveal-delay: 180ms;">
             <span class="industry-icon" aria-hidden="true">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
             </span>
@@ -564,7 +596,7 @@
             </div>
           </li>
 
-          <li class="industry-tile">
+          <li class="industry-tile" data-reveal style="--reveal-delay: 240ms;">
             <span class="industry-icon" aria-hidden="true">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
             </span>
@@ -574,7 +606,7 @@
             </div>
           </li>
 
-          <li class="industry-tile">
+          <li class="industry-tile" data-reveal style="--reveal-delay: 300ms;">
             <span class="industry-icon" aria-hidden="true">
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
             </span>
@@ -602,14 +634,14 @@
          ========================================================= -->
     <section class="section section-tinted" id="faq" aria-labelledby="faq-heading">
       <div class="container container-narrow">
-        <div class="section-header">
+        <div class="section-header" data-reveal>
           <p class="eyebrow">Common questions</p>
           <h2 id="faq-heading" class="section-title">
             Everything you need to know before getting started
           </h2>
         </div>
 
-        <div class="faq-list" id="faq-accordion">
+        <div class="faq-list" id="faq-accordion" data-reveal>
           <div class="faq-item">
             <h3 class="faq-question">
               <button
@@ -623,7 +655,7 @@
                 <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
               </button>
             </h3>
-            <div id="faq-panel-1" class="faq-panel" role="region" aria-labelledby="faq-btn-1">
+            <div id="faq-panel-1" class="faq-panel" role="region" aria-labelledby="faq-btn-1" data-open="true">
               <div class="faq-panel-inner">
                 <p>
                   For most 20–200 person businesses, a focused Sales Cloud rollout with data migration and core integrations goes live in <strong>4 to 6 weeks</strong>. More complex multi-department or custom ERP integrations typically run 8 to 10 weeks, always broken into weekly reviewable milestones.
@@ -645,7 +677,7 @@
                 <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
               </button>
             </h3>
-            <div id="faq-panel-2" class="faq-panel" role="region" aria-labelledby="faq-btn-2" hidden>
+            <div id="faq-panel-2" class="faq-panel" role="region" aria-labelledby="faq-btn-2" data-open="false" inert>
               <div class="faq-panel-inner">
                 <p>
                   We scope projects on transparent fixed-milestone packages tailored to your user count, data volume, and required integrations (such as Xero or Meta). During your free 30-minute consultation, we give you a clear cost range and license recommendation—so you never overpay for Salesforce tiers you do not need.
@@ -667,7 +699,7 @@
                 <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
               </button>
             </h3>
-            <div id="faq-panel-3" class="faq-panel" role="region" aria-labelledby="faq-btn-3" hidden>
+            <div id="faq-panel-3" class="faq-panel" role="region" aria-labelledby="faq-btn-3" data-open="false" inert>
               <div class="faq-panel-inner">
                 <p>
                   Yes. Because Pentacloud is certified across Salesforce, Zoho, and Xero, we understand how data maps between platforms. We clean duplicates, standardize phone/email formats, test imports in a sandbox first, and verify counts with your team before final go-live.
@@ -689,7 +721,7 @@
                 <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
               </button>
             </h3>
-            <div id="faq-panel-4" class="faq-panel" role="region" aria-labelledby="faq-btn-4" hidden>
+            <div id="faq-panel-4" class="faq-panel" role="region" aria-labelledby="faq-btn-4" data-open="false" inert>
               <div class="faq-panel-inner">
                 <p>
                   Every launch includes hypercare onboarding, recorded training sessions for new hires, and optional 24/7 managed admin support. Whether you need a new dashboard, workflow adjustment, or user permission update, our team responds quickly without needing a full-time internal admin.
@@ -711,7 +743,7 @@
                 <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
               </button>
             </h3>
-            <div id="faq-panel-5" class="faq-panel" role="region" aria-labelledby="faq-btn-5" hidden>
+            <div id="faq-panel-5" class="faq-panel" role="region" aria-labelledby="faq-btn-5" data-open="false" inert>
               <div class="faq-panel-inner">
                 <p>
                   You get GCC-aligned account leadership in Dubai and Doha for discovery, stakeholder alignment, and on-site workshops, paired with our certified Salesforce engineering hub in Bangalore for rapid configuration and 24/7 support—giving you enterprise quality at highly competitive turnaround speeds.
@@ -730,8 +762,8 @@
     <section class="section final-cta" id="final-consultation" aria-labelledby="final-cta-heading">
       <div class="container">
         <div class="hero-grid">
-          <div class="final-cta-copy">
-            <p class="eyebrow eyebrow-light">Start with clarity</p>
+          <div class="final-cta-copy" data-reveal>
+            <p class="eyebrow eyebrow-pill eyebrow-on-gradient">Start with clarity</p>
             <h2 id="final-cta-heading" class="final-cta-title">
               Ready to give your sales team a system they actually love using?
             </h2>
@@ -762,10 +794,11 @@
           </div>
 
           <!-- Repeated Lead Form -->
-          <div class="form-card">
+          <div class="form-card" data-reveal style="--reveal-delay: 100ms;">
             <div class="form-card-header">
-              <h3 class="form-card-title">Book a free consultation</h3>
-              <p class="form-card-subtitle">Tell us a bit about your team—we reply within 24 hours.</p>
+              <span class="form-badge">Free 30-Min Audit</span>
+              <h3 class="form-card-title">Schedule a free consultation</h3>
+              <p class="form-card-subtitle">We reply within 24 hours—tailored to your UAE or Qatar team.</p>
             </div>
 
             <form class="lead-form" id="footer-lead-form" novalidate>
@@ -841,8 +874,12 @@
                 ></textarea>
               </div>
 
-              <button type="submit" class="btn btn-primary btn-block btn-lg">
-                Book a free consultation
+              <button type="submit" class="btn btn-primary btn-block btn-lg js-submit-btn">
+                <span class="btn-spinner" aria-hidden="true"></span>
+                <span class="btn-tick" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                </span>
+                <span class="btn-label">Book a free consultation</span>
               </button>
 
               <p class="form-microcopy">
@@ -875,10 +912,11 @@
     <div class="container">
       <div class="footer-grid">
         <div class="footer-brand">
-          <div class="footer-logo-badge">
+          <div class="footer-logo-wrap">
             <img
               src="images/pentacloud-logo.png"
               alt="Pentacloud Consulting logo"
+              class="footer-logo-img"
               width="190"
               height="58"
               loading="lazy"
@@ -987,8 +1025,12 @@
           </div>
         </div>
 
-        <button type="submit" class="btn btn-primary btn-block">
-          Download the free checklist
+        <button type="submit" class="btn btn-primary btn-block js-submit-btn">
+          <span class="btn-spinner" aria-hidden="true"></span>
+          <span class="btn-tick" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+          </span>
+          <span class="btn-label">Download the free checklist</span>
         </button>
         <p class="form-microcopy">Instant browser download &mdash; zero spam.</p>
 

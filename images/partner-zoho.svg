@@ -4,5 +4,5 @@
   <rect x="19" y="14" width="16" height="16" rx="3" fill="none" stroke="#089949" stroke-width="2.4" transform="rotate(6 27 22)"/>
   <rect x="34" y="13" width="16" height="16" rx="3" fill="none" stroke="#226DB4" stroke-width="2.4" transform="rotate(-5 42 21)"/>
   <rect x="49" y="14" width="16" height="16" rx="3" fill="none" stroke="#F6B21D" stroke-width="2.4" transform="rotate(7 57 22)"/>
-  <text x="74" y="28" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="18" font-weight="700" fill="#E2EEFF" letter-spacing="0.02em">ZOHO</text>
+  <text x="74" y="28" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="18" font-weight="700" fill="#0D1B2A" letter-spacing="0.02em">ZOHO</text>
 </svg>
